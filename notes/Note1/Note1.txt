@@ -1,0 +1,28 @@
+Telas, elementos e fluxo do jogo:
+
+Quantas telas existem no jogo?
+4.
+O que são essas telas?
+Tela inicial, tela de jogo, tela de vitória do Jotaro e tela de vitória do Bad.
+Que elementos compõe essas telas?
+Tela inicial: fundo, escolha entre singleplayer e multiplayer, talvez um logo.
+Tela de jogo: fundo, Jotaro, Taco do Jotaro, bola, Bad, Taco do Bad.
+Tela de vitória: imagem com fundo provavelmente preto do vencedor moggando o perdedor com alguma fala em branco ou vermelho.
+Qual o fluxo do jogo?
+Tela inicial -> tela de jogo -> tela de vitória/derrota -> tela inicial.
+
+Objetivo, obstáculos e regras:
+Qual o objetivo do jogo?
+Fazer a bola passar pelo adversário, assim marcando 1 ponto. O jogo acaba quando algum dos jogadors fica com 2 pontos a mais que o adversário.
+Que obstáculos estão impedindo o jogador de realizar seu objetivo?
+O adversário está competindo pelo mesmo objetivo.
+Que regras definem como o jogo é jogado?
+Os tacos se movem de cima para baixo e rebatem a bola. A bola pode quicar na parte superior e inferior da tela. Se a bola passar pelo taco, o adversário pontua.
+
+Gameplay (expêriencia do jogo)
+Como é o gameplay do jogo?
+Os dois jogadores rebatem a bola até que um ganhe.
+Como o jogo é jogado?
+W e S move o Jotaro e seu taco para cima e para baixo. ↑ e ↓ movem o Bad e seu taco para cima e para baixo.
+Explique como o jogo é jogado (como ele deveria ser jogado)
+Ambos devem rebater a bola para conseguir seus pontos e vencer.
